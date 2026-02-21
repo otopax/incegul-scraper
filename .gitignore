@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+*.db
+artifacts/
+data/
+logs/
+.env
+*.xlsx
